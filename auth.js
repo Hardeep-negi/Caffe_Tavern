@@ -1,4 +1,4 @@
-const AUTH_API_BASE = "http://localhost:5000/api/auth";
+const AUTH_API_BASE = "https://caffe-tavern-backend.onrender.com/api/auth";
 
 function setFormMessage(form, text) {
   const message = form.querySelector(".form-message");
