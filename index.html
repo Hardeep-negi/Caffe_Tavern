@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Brownstone Coffee House</title>
+  <meta name="description" content="A neighborhood coffee house with separate pages for menu, products, drink options, cart, login, and signup.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inria+Serif:wght@300;400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="The Brownstone Coffee House">
+        <img src="Images/brownlogo.png" alt="Coffee house logo">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        Menu
+      </button>
+
+      <nav class="main-nav" id="site-nav" aria-label="Main navigation" data-nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Full Menu</a>
+        <a href="products.html">Order Online</a>
+        <a href="index.html#story">Our Story</a>
+        <a href="index.html#community">Community</a>
+        <a href="login.html">Log In</a>
+        <a class="nav-button" href="signup.html">Sign Up</a>
+        <a class="cart-link" href="cart.html" aria-label="Cart">Cart <span data-cart-count>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <p class="hero__eyebrow">Locally-Owned Coffee Shop Serving Cleveland</p>
+          <h1>Brewing Hope &amp; Great Coffee in the heart of Buckeye</h1>
+          <p class="hero__body">
+            Once a bar, now a beacon of ambition. <strong>The Brownstone Coffee House</strong> serves
+            coffee, pastries, and community with the calm editorial look you referenced.
+          </p>
+          <p class="hero__hours"><strong>Open 8am - 1pm Monday-Friday</strong></p>
+          <div class="hero__actions">
+            <a class="button button--outline" href="products.html">Order Ahead</a>
+            <a class="button button--solid" href="menu.html">Our Menu</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" data-float-root>
+          <img class="hero__cup" src="Images/coffeecup-1.png" alt="Coffee cup" data-float="18">
+          <img class="hero__stamp" src="Images/brownlogo.png" alt="" aria-hidden="true">
+        </div>
+      </div>
+    </section>
+
+    <section class="beans-strip">
+      <img src="Images/bean_border-1.png" alt="Coffee bean border">
+    </section>
+
+    <section class="feature-band">
+      <div class="container feature-band__grid">
+        <div class="feature-band__copy reveal">
+          <p class="section-label">Featured Special</p>
+          <h2>Serving up Something for Everyone.</h2>
+          <p>
+            From bold brews to sweet sips, every drink is crafted with care. Whether you're grabbing your
+            go-to latte or trying something rich like mocha, there is something on the menu to make everyone feel at home.
+          </p>
+          <a class="button button--accent" href="products.html">Start a Pickup Order</a>
+        </div>
+
+        <article class="spotlight-card reveal">
+          <div class="spotlight-card__top">
+            <img src="Menu_images/latte.png" alt="Signature latte">
+          </div>
+          <div class="spotlight-card__body">
+            <h3 class="spotlight-card__title">The "Tavern's Favorite" Signature Latte</h3>
+            <p class="spotlight-card__price">$5.00</p>
+            <p>Caffeine Level 100 mg</p>
+            <p>Our strong latte with any available syrup. We got you.</p>
+            <a href="product.html?id=latte">Order Ahead</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="merch-band">
+      <div class="container merch-band__grid">
+        <div class="merch-band__visual reveal" data-float-root>
+          <div class="merch-pattern"></div>
+          <img src="Images/bagandbean.png" alt="Bag of coffee beans" data-float="14">
+        </div>
+        <div class="merch-band__copy reveal">
+          <h2>Grab a Bag of our Best Brew!</h2>
+          <p>
+            Take a piece of the house home with you. Every bag of our signature roast helps power jobs,
+            mentorship, and hope right here in the neighborhood.
+          </p>
+          <p class="merch-band__meta">12 oz bag • 17-21 servings</p>
+          <a class="button button--accent" href="product.html?id=beans">Order Today</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="light-showcase">
+      <div class="container light-showcase__grid">
+        <div class="light-showcase__copy reveal">
+          <p class="section-label">Baked Goods, Pastries, &amp; Sandwiches</p>
+          <h2>Better Together: The Brownstone x Neighborhood Bakery</h2>
+          <p>
+            Every pastry we serve is made to pair beautifully with coffee. It is a sweet partnership that supports
+            local makers and keeps the menu warm, fresh, and inviting.
+          </p>
+          <a class="button button--solid" href="product.html?id=muffin">Order Now</a>
+        </div>
+        <div class="light-showcase__visual reveal" data-float-root>
+          <div class="light-showcase__pattern"></div>
+          <img class="light-showcase__muffin" src="Images/muffinandcoffee.png" alt="Muffin and coffee" data-float="16">
+        </div>
+      </div>
+    </section>
+
+    <section id="community" class="community-band">
+      <div class="container community-band__grid">
+        <div class="community-band__media reveal">
+          <img src="Images/jobs-photo.png" alt="Community and jobs">
+        </div>
+        <div class="community-band__copy reveal">
+          <p class="section-label">Committed to Reinvesting in Community</p>
+          <h2>Stronger Jobs Start Here.</h2>
+          <p>
+            Behind the counter, there is more than coffee brewing. Our training program helps young adults build
+            customer service, confidence, and practical life skills.
+          </p>
+          <p><strong>We're brewing more than coffee, we're brewing confidence, purpose, and life skills.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="story-band">
+      <div class="container story-band__grid">
+        <div class="story-band__copy reveal">
+          <h2>Repurposed. Reimagined. Reigniting Buckeye one cup at a time.</h2>
+          <p>
+            The Brownstone Coffee House is a nonprofit cafe where strong coffee fuels second chances.
+            We are creating jobs, building community, and serving hope daily in the heart of Buckeye.
+          </p>
+          <a class="button button--solid" href="menu.html">Read Our Story</a>
+        </div>
+        <div class="story-band__media reveal">
+          <img class="story-band__collage" src="Images/Image-cloud.png" alt="Coffee house building and team collage">
+        </div>
+      </div>
+    </section>
+
+    <section class="drip-band">
+      <div class="drip-card drip-card--rose reveal">
+        <p class="drip-card__label">The Drip</p>
+        <h3>The Simple Joy of Coffee: More Than Just a Drink</h3>
+        <p>
+          Coffee is ritual, comfort, and conversation. From the aroma that greets us in the morning to the connections
+          it inspires in cozy cafes, it brings people together.
+        </p>
+        <a class="button button--ghost" href="products.html">Read More</a>
+      </div>
+      <div class="drip-card drip-card--brown reveal">
+        <p class="drip-card__label">The Drip</p>
+        <h3>Why Morning People Have It Made</h3>
+        <p>
+          Whether you are a bold cold brew boss or a cozy cappuccino dreamer, your favorite drink says something
+          about your vibe. Let the menu match your mood.
+        </p>
+        <a class="button button--ghost" href="menu.html">Read More</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="Images/brownlogo.png" alt="Coffee house logo">
+        <p>Once a neighborhood bar, now a coffeehouse where strong coffee fuels stronger careers and community.</p>
+      </div>
+
+      <div>
+        <h4>Visit</h4>
+        <p>12302 Buckeye Rd</p>
+        <p>Cleveland, OH 44120</p>
+        <p>(216) 291-7620</p>
+        <p><strong>Open Monday-Friday</strong></p>
+        <p>8am-2pm</p>
+      </div>
+
+      <div>
+        <h4>Browse</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Full Menu</a>
+        <a href="products.html">Order Online</a>
+        <a href="cart.html">Cart</a>
+      </div>
+
+      <div>
+        <h4>Account</h4>
+        <a href="login.html">Log In</a>
+        <a href="signup.html">Sign Up</a>
+        <a href="product.html?id=mocha">Customize a Drink</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

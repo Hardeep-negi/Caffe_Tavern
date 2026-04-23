@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Menu | The Brownstone Coffee House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inria+Serif:wght@300;400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="menu-page">
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="index.html"><img src="Images/brownlogo.png" alt="Coffee house logo"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>Menu</button>
+      <nav class="main-nav" id="site-nav" data-nav>
+        <a href="index.html">Home</a>
+        <a class="is-active" href="menu.html">Full Menu</a>
+        <a href="products.html">Order Online</a>
+        <a href="index.html#story">Our Story</a>
+        <a href="login.html">Log In</a>
+        <a class="nav-button" href="signup.html">Sign Up</a>
+        <a class="cart-link" href="cart.html">Cart <span data-cart-count>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="listing-banner"></div>
+
+  <main class="container listing-layout listing-layout--menu">
+    <h1 class="page-title">Menu</h1>
+    <div class="listing-topbar">
+      <p class="listing-result" data-product-count>Showing all results</p>
+      <select class="listing-sort" data-listing-sort>
+        <option value="default">Sort by latest</option>
+        <option value="name">Sort by name</option>
+        <option value="price-low">Sort by price: low to high</option>
+        <option value="price-high">Sort by price: high to low</option>
+      </select>
+    </div>
+    <section class="menu-text-grid" data-menu-grid></section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

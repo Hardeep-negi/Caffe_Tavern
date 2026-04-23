@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | The Brownstone Coffee House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inria+Serif:wght@300;400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="index.html"><img src="Images/brownlogo.png" alt="Coffee house logo"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>Menu</button>
+      <nav class="main-nav" id="site-nav" data-nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Full Menu</a>
+        <a href="products.html">Order Online</a>
+        <a href="index.html#story">Our Story</a>
+        <a href="login.html">Log In</a>
+        <a class="nav-button" href="signup.html">Sign Up</a>
+        <a class="cart-link is-active" href="cart.html">Cart <span data-cart-count>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="listing-banner"></div>
+
+  <main class="container cart-layout" data-cart-page>
+    <section>
+      <div class="cart-table">
+        <div class="cart-table__header">
+          <div></div>
+          <div>Product</div>
+          <div>Price</div>
+          <div>Quantity</div>
+          <div>Subtotal</div>
+        </div>
+        <div data-cart-table></div>
+      </div>
+
+      <div class="cart-tools">
+        <div class="cart-tools__left">
+          <input type="text" placeholder="Coupon code">
+          <button class="button button--outline" type="button" data-apply-coupon>Apply coupon</button>
+        </div>
+        <div class="cart-tools__right">
+          <button class="button button--outline" type="button" data-update-cart>Update cart</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="cart-summary">
+      <h2>Cart totals</h2>
+      <div class="cart-summary__box">
+        <div class="cart-summary__row">
+          <strong>Subtotal</strong>
+          <strong data-cart-subtotal>$0.00</strong>
+        </div>
+        <div class="cart-summary__row">
+          <strong>Shipment 1</strong>
+          <div class="cart-summary__shipping">
+            <label><input type="radio" name="shipping" value="flat" checked> Flat rate: $5.00</label>
+            <label><input type="radio" name="shipping" value="pickup"> In-Store Pickup (The Brownstone Coffee House)</label>
+            <p>Shipping to OH. Change address</p>
+          </div>
+        </div>
+        <div class="cart-summary__row">
+          <strong>Total</strong>
+          <strong data-cart-total>$0.00</strong>
+        </div>
+      </div>
+
+      <div class="cart-summary__actions">
+        <button class="button button--accent" type="button">Proceed to checkout</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

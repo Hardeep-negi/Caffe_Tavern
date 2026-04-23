@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | The Brownstone Coffee House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inria+Serif:wght@300;400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-card auth-card--form reveal">
+      <a class="auth-back" href="index.html">Back to home</a>
+      <p class="section-label">Join the house</p>
+      <h1 class="auth-title">Create your account</h1>
+      <form class="auth-form" data-auth-form="signup">
+        <label>
+          Full name
+          <input type="text" name="name" placeholder="Your full name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" placeholder="Create a password" required>
+        </label>
+        <label>
+          Favorite order
+          <input type="text" name="favorite" placeholder="Mocha, croissant, chai latte...">
+        </label>
+        <button class="button button--solid" type="submit">Create account</button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+      <p class="auth-switch">Already a member? <a href="login.html">Log in here</a></p>
+    </section>
+
+    <section class="auth-card auth-card--showcase reveal">
+      <p class="section-label">Coffee club access</p>
+      <h2 class="auth-showcase-title">Start with one account and stay for the atmosphere.</h2>
+      <p>Get event updates, seasonal menu previews, and smoother repeat orders without the artwork covering the content.</p>
+      <div class="auth-showcase-media">
+        <img src="Images/muffinandcoffee.png" alt="Muffin and coffee">
+      </div>
+    </section>
+  </main>
+  <script src="data.js"></script>
+  <script src="auth.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
